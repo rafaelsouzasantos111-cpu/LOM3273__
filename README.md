@@ -25,16 +25,3 @@ Com aprovação para publicação: repositório GitHub > Settings > Pages > Buil
 ## Testes
 Execute `node tests/laboratorio.test.cjs` (opcional, requer Node.js). Foram verificados por testes de lógica os coeficientes, raízes, vértice, atualização do desenho, restauração e feedback. A estrutura HTML e os links internos foram verificados. O teste visual em navegador real não pôde ser concluído neste ambiente; verifique a página em seu navegador e em viewport móvel antes de publicar.
 
-## Enviar ao GitHub
-O ZIP de entrega inclui a pasta oculta `.git` com o histórico local. Após extrair, abra a pasta no VS Code. Crie um repositório vazio no GitHub, inicialmente privado, com o nome `lob1059-fundamentos-matematica`. No terminal, dentro da pasta, execute:
-
-```bash
-git config user.name "Seu Nome"
-git config user.email "seu-email@example.com"
-git status
-git log --oneline
-git remote add origin https://github.com/USUARIO/lob1059-fundamentos-matematica.git
-git push -u origin main
-```
-
-Troque USUARIO pelo seu login. Os commits de preparação têm identidade genérica, não simulam a autoria do estudante. Após autorizar a publicação, configure o GitHub Pages conforme a seção Publicar. O projeto não está publicado remotamente.
