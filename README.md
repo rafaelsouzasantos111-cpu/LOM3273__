@@ -17,7 +17,3 @@ Abra `index.html` diretamente no navegador ou use a extensão Live Server do VS 
 - Simulador com atualização dos coeficientes, fórmula simplificada, raízes reais, vértice e tratamento de funções afins e constantes.
 - Atividade de funções com correção e resolução.
 - Histórico Git local na branch `main`.
-
-## Testes
-Execute `node tests/laboratorio.test.cjs` (opcional, requer Node.js). Foram verificados por testes de lógica os coeficientes, raízes, vértice, atualização do desenho, restauração e feedback. A estrutura HTML e os links internos foram verificados. O teste visual em navegador real não pôde ser concluído neste ambiente; verifique a página em seu navegador e em viewport móvel antes de publicar.
-
