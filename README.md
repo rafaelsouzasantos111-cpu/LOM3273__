@@ -10,10 +10,6 @@ Protótipo independente de landing page de apoio à disciplina LOB1059 da Escola
 ## Executar localmente
 Abra `index.html` diretamente no navegador ou use a extensão Live Server do VS Code. Nenhuma instalação de pacotes é necessária.
 
-## Publicar
-Com aprovação para publicação: repositório GitHub > Settings > Pages > Build and deployment > Deploy from a branch > main > /(root) > Save.
-
-> Nota: este repositório não constitui portal oficial da USP. Não inclua dados pessoais de estudantes, materiais protegidos sem autorização ou credenciais.
 
 ## Atividade realizada
 
