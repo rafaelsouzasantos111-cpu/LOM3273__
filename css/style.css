@@ -1,0 +1,29 @@
+:root{font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:#162b3b;background:#f8fafc;scroll-behavior:smooth}*{box-sizing:border-box}body{margin:0;line-height:1.6}.wrap{width:min(1100px,92%);margin:auto}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:10}.topbar{background:#fff;border-bottom:1px solid #e1e7ed;position:sticky;top:0;z-index:5}.nav{display:flex;justify-content:space-between;align-items:center;min-height:70px;gap:16px}.brand{font-weight:850;font-size:1.25rem;color:#123d5a;text-decoration:none}.brand span{font-size:.85rem;font-weight:600;color:#547085}nav{display:flex;gap:18px}nav a{color:#334c60;text-decoration:none;font-weight:600}a:hover,a:focus-visible{color:#00788b}.hero{padding:92px 0 78px;background:linear-gradient(130deg,#123e60,#08788a);color:#fff}.hero .wrap{max-width:1100px}.eyebrow{font-size:.79rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:#0d8291}.hero .eyebrow{color:#95f1e5}.hero h1{max-width:780px;font-size:clamp(2.3rem,5vw,4.3rem);line-height:1.12;letter-spacing:-.045em;margin:17px 0}.hero p{max-width:660px;font-size:1.12rem;color:#e2f4f6}.button{display:inline-block;background:#c3f4e6;color:#103c52;border-radius:8px;text-decoration:none;font-weight:800;padding:13px 22px;margin-top:18px}.button:hover{background:#fff}.metrics{display:flex;gap:32px;flex-wrap:wrap;margin-top:50px}.metrics span{color:#e0f6fa}.metrics b{font-size:1.6rem;color:#fff;margin-right:6px}.section{padding-top:78px;padding-bottom:80px}h2{font-size:clamp(1.9rem,3.6vw,2.65rem);line-height:1.2;margin:10px 0 15px}h3{line-height:1.3}.intro{color:#536879;max-width:770px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.card{background:#fff;border:1px solid #dce5eb;border-radius:14px;padding:24px;box-shadow:0 5px 20px #082b4408}.card span{font-size:.8rem;font-weight:800;color:#087b8b}.card h3{margin:12px 0}.card p{color:#526678;margin:0}.contrast{background:#eaf3f5}.lab{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;align-items:center}.sliders{display:grid;gap:8px;margin-top:20px}.sliders label{font-weight:750}.sliders input{width:100%;accent-color:#087f8c}.reset{justify-self:start;border:1px solid #0c7384;background:white;border-radius:8px;padding:10px 16px;font-weight:700;cursor:pointer;margin-top:8px}.graphbox{padding:20px;background:#fff;border:1px solid #d8e6e9;border-radius:16px;box-shadow:0 8px 24px #082b4410}.graphbox h3{text-align:center}.graphbox canvas{display:block;width:100%;height:auto}.hint{text-align:center;font-size:.83rem;color:#677b8b}footer{background:#133d55;color:#dcebf2;padding:25px 0;font-size:.9rem}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}@media(max-width:800px){.cards{grid-template-columns:repeat(2,1fr)}.lab{grid-template-columns:1fr;gap:22px}.hero{padding:65px 0}}@media(max-width:540px){.nav{align-items:flex-start;flex-direction:column;padding:15px 0;gap:6px}nav{gap:12px;flex-wrap:wrap}.cards{grid-template-columns:1fr}.metrics{gap:14px}.section{padding-top:56px;padding-bottom:56px}}
+
+/* Identidade visual personalizada e melhorias de interação. */
+:root{color:#172b3d;background:#f5f7fa}
+.topbar{border-bottom:1px solid #dae2e9}
+.brand{color:#172c48}
+.hero{background:linear-gradient(130deg,#182b49,#354c73 70%,#24756b)}
+.hero .eyebrow{color:#bbf2df}
+.button{background:#d3f5e4;color:#183a35}
+.card{border-top:3px solid #416584}
+.card span,.eyebrow,.module-link{color:#27685e}
+.contrast{background:#e9eff6}
+.graphbox{min-width:0}
+section{scroll-margin-top:115px}
+.module-link{display:inline-block;margin-top:12px;font-weight:750}
+.facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:18px 0 0;padding-top:14px;border-top:1px solid #e1e7ed}
+.facts dt{font-size:.76rem;color:#536879}
+.facts dd{margin:3px 0;font-weight:700;overflow-wrap:anywhere}
+.exercise{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:#fff;padding:26px;border:1px solid #dce5eb;border-radius:14px}
+.exercise p{margin-top:0}
+.exercise fieldset{border:0;margin:0;padding:0}
+.exercise legend{font-weight:750;margin-bottom:6px}
+.exercise label{display:block;padding:8px 0;cursor:pointer}
+.exercise input{accent-color:#27685e}
+#feedback{margin:12px 0;font-weight:700}
+details summary{cursor:pointer;color:#27685e;font-weight:700}
+details p{margin:12px 0 0!important}
+@media(max-width:650px){.exercise{grid-template-columns:1fr;gap:12px}.facts{grid-template-columns:1fr 1fr}.graphbox{padding:14px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}

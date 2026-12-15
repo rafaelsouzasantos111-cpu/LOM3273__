@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Portal de apoio à disciplina LOB1059 — Fundamentos de Matemática da EEL-USP.">
+  <title>LOB1059 | Fundamentos de Matemática</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+ <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+ <header class="topbar"><div class="wrap nav"><a href="#inicio" class="brand">LOB1059 <span>· EEL-USP</span></a><nav aria-label="Navegação principal"><a href="#modulos">Módulos</a><a href="#laboratorio">Laboratório</a><a href="#sobre">Sobre</a></nav></div></header>
+ <main id="conteudo">
+  <section id="inicio" class="hero"><div class="wrap"><div class="eyebrow">Fundamentos de Matemática · 60 horas · 4 créditos-aula</div><h1>Fundamentos de Matemática para Engenharia.</h1><p>Explore números, funções, trigonometria, sistemas lineares, limites e continuidade. Um espaço de apoio à aprendizagem, organizado a partir do programa da disciplina.</p><a class="button" href="#modulos">Explorar os módulos ↓</a><div class="metrics"><span><b>6</b> módulos</span><span><b>24</b> tópicos de aula</span><span><b>1</b> laboratório interativo</span></div></div></section>
+  <section id="modulos" class="section wrap"><div class="eyebrow">Percurso de aprendizagem</div><h2>Conteúdo da disciplina</h2><p class="intro">Seis módulos organizam os 24 tópicos da ementa oficial. Escolha um tema para revisar o conteúdo e experimente a aplicação no laboratório.</p><div class="cards">
+    <article class="card"><span>01 · Aulas 1–4</span><h3>Números e Álgebra</h3><p>Números reais, fatoração, expressões racionais, desigualdades e valor absoluto.</p></article>
+    <article class="card"><span>02 · Aulas 5–8</span><h3>Funções</h3><p>Domínio, imagem, composição, inversa, funções exponenciais e logarítmicas.</p><a class="module-link" href="#atividade">Praticar funções →</a></article>
+    <article class="card"><span>03 · Aulas 9–11</span><h3>Trigonometria</h3><p>Funções trigonométricas, círculo trigonométrico, identidades e funções inversas.</p></article>
+    <article class="card"><span>04 · Aulas 12–13</span><h3>Sistemas Lineares</h3><p>Determinantes, regra de Cramer e classificação de sistemas.</p></article>
+    <article class="card"><span>05 · Aulas 14–22</span><h3>Limites</h3><p>Definição, limites laterais, limites infinitos, assíntotas e limites trigonométricos.</p></article>
+    <article class="card"><span>06 · Aulas 23–24</span><h3>Continuidade</h3><p>Continuidade, descontinuidades e teorema do valor intermediário.</p></article>
+   </div></section>
+  <section id="laboratorio" class="section contrast"><div class="wrap lab"><div><div class="eyebrow">Laboratório de funções</div><h2>Experimente uma função polinomial</h2><p>Altere os coeficientes da função <strong>f(x) = ax² + bx + c</strong> e observe o gráfico. Para a ≠ 0, a função é quadrática; para a = 0, é afim ou constante.</p><div class="sliders"><label for="a">a = <output id="a-value">1</output></label><input id="a" type="range" min="-3" max="3" step="1" value="1"><label for="b">b = <output id="b-value">-2</output></label><input id="b" type="range" min="-6" max="6" step="1" value="-2"><label for="c">c = <output id="c-value">-3</output></label><input id="c" type="range" min="-6" max="6" step="1" value="-3"><button id="reset" type="button" class="reset">Restaurar valores</button></div></div><div class="graphbox"><h3 id="formula">f(x) = x² − 2x − 3</h3><canvas id="graph" width="720" height="480" role="img" aria-label="Gráfico cartesiano da função quadrática com coeficientes ajustáveis"></canvas><p class="hint">Janela: x de −6 a 6, y de −12 a 24.</p><dl class="facts" aria-live="polite"><div><dt>Tipo</dt><dd id="type"></dd></div><div><dt>Raízes reais</dt><dd id="roots"></dd></div><div><dt>Vértice</dt><dd id="vertex"></dd></div></dl></div></div></section>
+  <section id="atividade" class="section wrap"><h2>Atividade prática: funções</h2><div class="exercise"><div><p>Considere <strong>f(x) = x² − 2x − 3</strong>. Quais são os valores de x para os quais f(x) = 0?</p><p>Use o simulador para investigar os pontos em que o gráfico cruza o eixo horizontal.</p></div><form id="exercise"><fieldset><legend>Selecione a resposta</legend><label><input type="radio" name="answer" value="a" required> −3 e 1</label><label><input type="radio" name="answer" value="b"> −1 e 3</label><label><input type="radio" name="answer" value="c"> 0 e 2</label></fieldset><button class="reset" type="submit">Verificar resposta</button><p id="feedback" role="status"></p><details><summary>Ver resolução</summary><p>Fatorando: x² − 2x − 3 = (x − 3)(x + 1). Portanto, x − 3 = 0 ou x + 1 = 0, isto é, x = 3 ou x = −1.</p></details></form></div></section>
+  <section id="sobre" class="section wrap"><div class="eyebrow">Informações acadêmicas</div><h2>Sobre a LOB1059</h2><p class="intro">Disciplina semestral da Escola de Engenharia de Lorena, com objetivo de desenvolver os fundamentos matemáticos necessários ao estudo do Cálculo. Conteúdo curricular baseado no programa oficial do Sistema Júpiter, com ativação em 01/01/2027.</p><p><strong>Observação:</strong> este é um protótipo didático independente. Não é uma página oficial publicada pela USP. Consulte sempre os canais institucionais para dados de oferecimento e avaliação.</p></section>
+ </main><footer><div class="wrap">Protótipo educacional · LOB1059 — Fundamentos de Matemática · EEL-USP</div></footer>
+</body></html>
